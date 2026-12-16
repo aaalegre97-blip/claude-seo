@@ -189,3 +189,7 @@ id_ed25519.*
 # Local scratch and generated decks (never shipped)
 tmp/
 outputs/
+
+# Local install files (10/8 setup): browser download + MCP field config
+ms-playwright/
+skills/seo/dataforseo-field-config.json
